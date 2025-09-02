@@ -1,0 +1,245 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* height: 100vh; */
+}
+
+body {
+  background-color:  #777;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  justify-content: center;
+  color: white;
+}
+
+.customer-container {
+  padding: 50px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.header button {
+  background-color: #777777;
+  margin-top: 45px;
+  padding: 6px;
+  color: white;
+  border-radius: 45px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  margin-bottom: 12px;
+}
+
+.header h1 {
+  height: 30px;
+  margin-bottom: 20px;
+}
+
+.header p {
+  font-size: 16px;
+  margin-bottom: 30px;
+  color: #ccc;
+}
+
+
+.custom-test {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 10px;
+  /* margin: auto; */
+  /* padding: 6px 5px; */
+}
+
+.tesk {
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+.test2-custom {
+  height: 170px;
+}
+
+/* .test5-custom {
+  padding-bottom: 50px;
+} */
+
+.photo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.team-photo {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+span {
+  display: block;
+  align-items: flex-start;
+  justify-content: left;
+  margin-bottom: 12px;
+  text-align: left;
+}
+
+.custom-test p {
+  font-size: 12px;
+  display: block;
+  text-align: start;
+  justify-content: left;
+  margin-bottom: 12px;
+  color: #f4eaea;
+}
+
+.name h2 {
+  font-size: 12px;
+  color: #fff;
+  display: block;
+}
+
+.name p {
+  font-size: 12px;
+  color: #ccc;
+}
+
+/* faquently section*/
+.section p {
+  text-align: center;
+  color: #ccc;
+}
+.faq{
+  width: 50%;
+}
+.fag-buttons {
+  width: 40%;
+}
+
+.fag-buttons .faq-btn {
+  font-size: 12px;
+  background: #b9b4b4;
+  border: none;
+  border-radius: 14px;
+  color: white;
+  margin-bottom: 8px;
+  padding: 3px 10px;
+  display: flex;
+}
+.faq button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  background: #8e8282;
+  color: #ccc;
+  border: none;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  text-align: start;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.fag-buttons p {
+  margin-bottom: 45px;
+  font-weight: 18px;
+}
+
+.fag-buttons h2 {
+  font-size: 50px;
+  color: white;
+}
+.faq span {
+  margin-top: 10px;
+  font-size: 30px;
+}
+
+.faq-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 50px;
+}
+.contact-btn {
+  padding: 12px 20px;
+  background: #374151;
+  color: white;
+  border-radius: 9px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.contact-btn:hover {
+  background: #ccc;
+}
+
+/* cta section*/
+.section-cta {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(to bottom, #777, #ccc);
+  border-radius: 12px;
+  margin-top: 50px;
+}
+
+.section-cta h2 {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.section-cta p {
+  margin-bottom: 25px;
+  color: #ccc;
+}
+
+.section-cta .buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.section-cta .btn-primary {
+  padding: 12px 24px;
+  background: #1703f3;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.section-cta .btn-secondary {
+  padding: 12px 24px;
+  background: white;
+  border: none;
+  border-radius: 15px;
+  /* color: white; */
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.section-cta .btn-primary:hover {
+  background: #777;
+}
+
+.section-cta .btn-secondary:hover {
+  background: #777;
+}
+
+.picture .pict {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.team-picture {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
